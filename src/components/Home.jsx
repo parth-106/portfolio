@@ -125,7 +125,7 @@ const Home = () => {
           animate={{ opacity: 1 }}
           transition={{ delay: 1.2 }}
         >
-          <span className='text-slate-600 text-xs tracking-widest uppercase'>Scroll</span>
+          <span className='text-slate-600 text-xs tracking-widest uppercase'></span>
           <motion.div
             className='w-px h-10 bg-gradient-to-b from-indigo-400 to-transparent'
             animate={{ scaleY: [1, 0.4, 1], opacity: [1, 0.3, 1] }}
