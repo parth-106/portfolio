@@ -112,7 +112,7 @@ const Home = () => {
             </button>
           </motion.a>
 
-          <motion.a href="mailto:ganeshshirke81923@gmail.com" whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.96 }}>
+          <motion.a href="mailto:patelparth106@gmail.com" whileHover={{ scale: 1.04 }} whileTap={{ scale: 0.96 }}>
             <button className='px-8 py-3.5 rounded-xl font-semibold text-slate-300 border border-white/10
                                hover:border-indigo-400/50 hover:text-white transition-all duration-300 glass'>
               Hire Me
