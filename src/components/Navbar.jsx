@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { FaBars, FaTimes } from "react-icons/fa";
 import { Link } from "react-scroll";
 import { socialMedia, navlinks } from "../data/data";
-import Resume from "../assets/ParthResume1.pdf";
+import Resume from "../assets/ParthResume.pdf";
 
 const Navbar = () => {
   const [nav, setNav] = useState(false);
