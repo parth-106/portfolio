@@ -135,8 +135,30 @@ const Home = () => {
               className='aspect-square w-full rounded-[1.45rem] object-cover object-center'
             />
           </div>
-          <div className='absolute -bottom-4 -left-4 h-20 w-20 rounded-full border border-indigo-300/30 bg-indigo-500/20 backdrop-blur-sm' />
-          <div className='absolute -right-4 top-10 h-12 w-12 rounded-full border border-pink-300/30 bg-pink-500/20 backdrop-blur-sm' />
+          {/* for future reference */}
+          {/* <motion.div
+            initial={{ opacity: 0, y: 16 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 0.45, delay: 0.75 }}
+            className='absolute -bottom-6 left-6 right-6 z-10 rounded-2xl border border-white/15 bg-slate-950/75 px-5 py-4 shadow-xl shadow-indigo-950/40 backdrop-blur-md'
+          >
+            <div className='flex items-center justify-between gap-4'>
+              <div>
+                <p className='text-xs font-medium uppercase tracking-[0.16em] text-indigo-300'>
+                  Web Developer
+                </p>
+                <p className='mt-1 text-sm font-semibold text-white'>
+                  Building thoughtful digital experiences 
+                </p>
+              </div>
+              <div className='flex shrink-0 items-center gap-2 mt-5 text-xs font-medium text-emerald-300'>
+                <span className='h-2.5 w-2.5 rounded-full bg-emerald-400 shadow-[0_0_12px_rgba(52,211,153,0.85)]' />
+                Available
+              </div>
+            </div>
+          </motion.div> */}
+          <div className='pointer-events-none absolute -bottom-4 -left-4 h-20 w-20 rounded-full border border-indigo-300/30 bg-indigo-500/20 backdrop-blur-sm' />
+          <div className='pointer-events-none absolute -right-4 top-10 h-12 w-12 rounded-full border border-pink-300/30 bg-pink-500/20 backdrop-blur-sm' />
         </motion.div>
 
         {/* Scroll indicator */}
