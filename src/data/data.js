@@ -78,7 +78,7 @@ export const experiences = [
     icon: implevision_logo,
     icon_width: "50px",
     iconBg: "#E6DEDD",
-    date: `June 2021 - ${new Date().getFullYear()} (present)`,
+    date: `June 2021 - July 2026`,
     points: [
       "Designing, developing, and maintaining scalable web applications using React.js and modern JavaScript/TypeScript frameworks.",
       "Collaborating closely with UI/UX designers and frontend developers to deliver high-quality user experiences.",
