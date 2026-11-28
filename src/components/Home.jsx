@@ -1,6 +1,7 @@
 import { motion } from 'framer-motion';
 import { HiArrowNarrowRight } from 'react-icons/hi';
 import { FaArrowCircleUp } from 'react-icons/fa';
+import portrait from '../assets/Parth.jpg';
 
 /* ── Floating particle ────────────────────────────────────── */
 const FloatDot = ({ style, delay = 0 }) => (
@@ -51,7 +52,8 @@ const Home = () => {
       />
 
       {/* Content */}
-      <div className='relative max-w-[1000px] mx-auto px-8 w-full'>
+      <div className='relative max-w-[1200px] mx-auto px-8 w-full grid items-center gap-12 lg:grid-cols-[1.05fr_0.95fr]'>
+        <div>
 
         <motion.p
           initial={{ opacity: 0, y: 20 }}
@@ -117,10 +119,29 @@ const Home = () => {
             </button>
           </motion.a>
         </motion.div>
+        </div>
+
+        <motion.div
+          initial={{ opacity: 0, scale: 0.92, x: 28 }}
+          animate={{ opacity: 1, scale: 1, x: 0 }}
+          transition={{ duration: 0.7, delay: 0.25 }}
+          className='relative mx-auto w-full max-w-[390px] lg:max-w-[440px] order-first lg:order-none'
+        >
+          <div className='absolute -inset-5 rounded-[2rem] bg-gradient-to-br from-indigo-500/35 via-transparent to-pink-500/35 blur-2xl' />
+          <div className='relative overflow-hidden rounded-[2rem] border border-white/15 bg-white/5 p-3 shadow-2xl shadow-indigo-950/60 backdrop-blur-sm'>
+            <img
+              src={portrait}
+              alt='Parth Patel'
+              className='aspect-square w-full rounded-[1.45rem] object-cover object-center'
+            />
+          </div>
+          <div className='absolute -bottom-4 -left-4 h-20 w-20 rounded-full border border-indigo-300/30 bg-indigo-500/20 backdrop-blur-sm' />
+          <div className='absolute -right-4 top-10 h-12 w-12 rounded-full border border-pink-300/30 bg-pink-500/20 backdrop-blur-sm' />
+        </motion.div>
 
         {/* Scroll indicator */}
         <motion.div
-          className='absolute bottom-10 left-8 flex flex-col items-center gap-2'
+          className='absolute -bottom-20 left-8 hidden flex-col items-center gap-2 lg:flex'
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 1.2 }}
